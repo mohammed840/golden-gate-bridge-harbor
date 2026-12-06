@@ -1,0 +1,7 @@
+{
+  "tower_design": ["The tower silhouette is absent or has no legible framed openings.", "A portal rhythm is visible, but openings look uneven, obstructed or weakly framed.", "The towers read as coherent stepped red frames with four clear, proportionate upper bays, as in the target."],
+  "pier_and_bracing": ["The area under the deck is empty, solid, or unreadable.", "Diagonal members or piers are present, but the stacked panels or their connections are unclear.", "Two stacked X panels read clearly under the deck and visually connect each tower to a convincing pier."],
+  "suspended_span": ["The deck, cables and towers do not read as a connected suspension bridge.", "The span connects, but the hanger spacing, cable silhouette or truss rhythm breaks down visibly.", "Sweeping main cables, repeated hangers and a continuous trussed deck form a coherent suspension system in both views."],
+  "site_and_materials": ["The setting is absent or materials obscure the bridge.", "Water, banks or steel colors appear, but the shore transition, hierarchy or palette is incomplete.", "Muted bay and headlands frame the warm steelwork and distinct concrete bases without competing with the structure."],
+  "composition": ["Neither view explains the bridge or the near tower is illegible.", "One view works, but cropping, scale, occlusion or camera placement weakens the other.", "The low perspective emphasizes a legible near tower and a receding far tower; the overview shows the complete suspended span."]
+}
